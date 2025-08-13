@@ -52,6 +52,14 @@ export default {
 					DEFAULT: 'hsl(var(--card))',
 					foreground: 'hsl(var(--card-foreground))'
 				},
+				water: {
+					safe: 'hsl(var(--water-safe))',
+					'safe-foreground': 'hsl(var(--water-safe-foreground))',
+					warning: 'hsl(var(--water-warning))',
+					'warning-foreground': 'hsl(var(--water-warning-foreground))',
+					critical: 'hsl(var(--water-critical))',
+					'critical-foreground': 'hsl(var(--water-critical-foreground))'
+				},
 				sidebar: {
 					DEFAULT: 'hsl(var(--sidebar-background))',
 					foreground: 'hsl(var(--sidebar-foreground))',
@@ -67,6 +75,18 @@ export default {
 				lg: 'var(--radius)',
 				md: 'calc(var(--radius) - 2px)',
 				sm: 'calc(var(--radius) - 4px)'
+			},
+			backgroundImage: {
+				'gradient-water': 'var(--gradient-water)',
+				'gradient-dashboard': 'var(--gradient-dashboard)',
+				'gradient-safe': 'var(--gradient-safe)',
+				'gradient-warning': 'var(--gradient-warning)',
+				'gradient-critical': 'var(--gradient-critical)'
+			},
+			boxShadow: {
+				'water': 'var(--shadow-water)',
+				'card': 'var(--shadow-card)',
+				'glow': 'var(--shadow-glow)'
 			},
 			keyframes: {
 				'accordion-down': {
@@ -84,11 +104,27 @@ export default {
 					to: {
 						height: '0'
 					}
+				},
+				'water-pulse': {
+					'0%, 100%': { 
+						transform: 'scale(1)',
+						opacity: '1'
+					},
+					'50%': { 
+						transform: 'scale(1.05)',
+						opacity: '0.8'
+					}
+				},
+				'level-rise': {
+					from: { transform: 'translateY(100%)' },
+					to: { transform: 'translateY(0%)' }
 				}
 			},
 			animation: {
 				'accordion-down': 'accordion-down 0.2s ease-out',
-				'accordion-up': 'accordion-up 0.2s ease-out'
+				'accordion-up': 'accordion-up 0.2s ease-out',
+				'water-pulse': 'water-pulse 2s ease-in-out infinite',
+				'level-rise': 'level-rise 0.8s ease-out'
 			}
 		}
 	},
